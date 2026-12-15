@@ -24,7 +24,7 @@ I enjoy exploring programming, low-level computing, Linux, and the fundamentals 
 ## Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,assembly,linux,bash,powershell,github,vscode,vim" alt="Python, C, Assembly, Linux, Bash, PowerShell, GitHub, Visual Studio Code, and Vim" />
+  <img src="https://skillicons.dev/icons?i=python,c,linux,bash,powershell,github,vscode,vim" alt="Python, C, Linux, Bash, PowerShell, GitHub, Visual Studio Code, and Vim" />
 </p>
 
 ## Areas of Interest
