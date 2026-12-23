@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Sagun 👋
+# Phantom Slayer
 
 ### Computer Science • Systems • Cybersecurity
 
@@ -8,8 +8,8 @@ Learning how computers work — from low-level code to operating systems.
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-sagun--labs-181717?style=for-the-badge&logo=github)](https://github.com/sagun-labs)
-[![Learning](https://img.shields.io/badge/Status-Always%20Learning-2ea44f?style=for-the-badge)](https://github.com/sagun-labs)
+[![GitHub](https://img.shields.io/badge/GitHub-phantomslayer8-181717?style=for-the-badge&logo=github)](https://github.com/phantomslayer8)
+[![Learning](https://img.shields.io/badge/Status-Always%20Learning-2ea44f?style=for-the-badge)](https://github.com/phantomslayer8)
 
 </div>
 
@@ -17,9 +17,9 @@ Learning how computers work — from low-level code to operating systems.
 
 ## About
 
-I'm a computer science learner interested in understanding how software and computer systems work.
+I'm a computer science learner focused on understanding how software and computer systems work.
 
-I enjoy exploring programming, low-level computing, Linux, and the fundamentals behind technology. I use notes and small projects to document what I learn and strengthen my understanding.
+I explore programming, low-level computing, Linux, and the fundamentals behind technology. I document what I learn through notes, experiments, and projects — building understanding one step at a time.
 
 ## Technologies & Tools
 
@@ -29,18 +29,18 @@ I enjoy exploring programming, low-level computing, Linux, and the fundamentals 
 
 ## Areas of Interest
 
-- **Programming:** Building a strong foundation in C and Python.
-- **Low-level computing:** Exploring Assembly and how computers execute instructions.
-- **Operating systems:** Learning Linux and the command line.
-- **Cybersecurity:** Studying security concepts and responsible, defensive practices.
-- **Computer science fundamentals:** Understanding the ideas behind hardware, software, and networks.
+- **Programming:** Strengthening foundations in C and Python.
+- **Low-level computing:** Understanding how computers execute instructions.
+- **Operating systems:** Exploring Linux, system behaviour, and the command line.
+- **Cybersecurity:** Learning security concepts and responsible defensive practices.
+- **Computer science fundamentals:** Exploring the ideas behind hardware, software, and networks.
 
 ## Featured Project
 
 <table>
   <tr>
     <td width="100%">
-      <h3><a href="https://github.com/sagun-labs/computer-science-journey">Computer Science Journey</a></h3>
+      <h3><a href="https://github.com/phantomslayer8/computer-science-journey">Computer Science Journey</a></h3>
       A growing collection of notes, code, experiments, and projects documenting my computer science learning.
     </td>
   </tr>
@@ -53,11 +53,11 @@ I enjoy exploring programming, low-level computing, Linux, and the fundamentals 
 - Keep notes clear and useful.
 - Improve projects one step at a time.
 
-## Contact
+## Community
 
 <p align="center">
   <a href="https://discord.gg/ryVdXsCQh">
-    <img src="https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join my Discord community" />
+    <img src="https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the community on Discord" />
   </a>
 </p>
 
